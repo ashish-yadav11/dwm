@@ -294,6 +294,7 @@ static const Key keys[] = {
 	{ MODLKEY,                      XK_i,           incnmaster,             {.i = +1 } },
 	{ MODLKEY|ShiftMask,            XK_i,           incnmaster,             {.i = -1 } },
 	{ MODLKEY,                      XK_Return,      zoomvar,                {.i = +1} },
+	{ MODLKEY,                      XK_z,           zoomvar,                {.i = +1} },
 	{ MODLKEY|ShiftMask,            XK_Return,      zoomvar,                {.i = -1} },
 	{ MODLKEY|ControlMask,          XK_Return,      zoom,                   {0} },
 	{ MODLKEY,                      XK_space,       focuslastvisible,       {.i = 0} },
