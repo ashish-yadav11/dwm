@@ -374,7 +374,7 @@ static const Key keys[] = {
 	{ MODLKEY|ShiftMask,            XK_l,           spawn,                  SHCMD("systemctl start lock.service; screen off") },
 	{ MODLKEY|ShiftMask,            XK_q,           spawn,                  SCRIPTCMD("quit.sh") },
 	{ MODLKEY|ControlMask,          XK_h,           spawn,                  SCRIPTCMD("hotspot_launch.sh") },
-	{ MODLKEY|ControlMask,          XK_l,           spawn,                  CMD("systemctl", "restart", "iiserlogin.service") },
+	{ MODLKEY|ControlMask,          XK_l,           spawn,                  CMD("systemctl", "--user", "restart", "iiserlogin.service") },
 	{ MODLKEY|ControlMask,          XK_m,           spawn,                  SCRIPTCMD("toggletouchpad.sh") },
 	{ SUPKEY|ControlMask,           XK_m,           spawn,                  SCRIPTCMD("togglekeynav.sh") },
 	{ MODLKEY|ControlMask,          XK_r,           spawn,                  SCRIPTCMD("reflector_launch.sh") },
